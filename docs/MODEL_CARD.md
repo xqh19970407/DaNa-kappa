@@ -1,5 +1,8 @@
 # DANA-kappa frozen inference model
 
+**Paper:** [Han et al., Accelerated Discovery of Ultralow-Thermal-Conductivity
+Crystals](https://arxiv.org/abs/2611.38832). [BibTeX](PAPER_CITATION.bib)
+
 **Name:** Distribution-Aware Neighborhood Attention (DANA-κ).
 **Input:** periodic crystal structure with element identities.
 **Output:** ln of the 300 K total lattice conductivity in W m^-1 K^-1;
