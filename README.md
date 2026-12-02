@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="DANA-κ — Distribution-Aware Neighborhood Attention for crystal thermal conductivity" width="1100">
+  <img src="assets/dana-kappa-logo.png" alt="DANA-κ logo: heat-flow motif above a blue crystal lattice" width="420">
 </p>
 
 <p align="center">

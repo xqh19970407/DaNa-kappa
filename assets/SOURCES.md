@@ -1,5 +1,9 @@
 # Figure sources
 
+`dana-kappa-logo.png` is the project logo supplied by the authors on
+2026-12-02. The original 1447 × 1087 PNG is retained unchanged and displayed
+at 420 pixels wide in the README.
+
 `banner.svg` is editable repository artwork.
 
 `paper_figure1.pdf` is Figure 1 from the authors' current manuscript
